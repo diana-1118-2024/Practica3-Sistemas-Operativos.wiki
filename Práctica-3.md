@@ -16,7 +16,7 @@
 * Automatizar la extracción y visualización de información de texto mediante scripts.
 * Evaluar un correcto funcionamiento de scripts desarrollados en bash aplicando criterios de adaptabilidad a cambios futuros.
 # Desarrollo:
-## Generar un script en bash
+## GENERAR UN SCRIPT EN BASH
 
 * Ingresamos a la terminal de CentOS y usamos un editor de texto como nano o vin para la creación del script, en mi este caso vamos ha utilizar nano,
 y ejecutamos el siguiente comando: 
@@ -31,7 +31,7 @@ nano script.sh
 
 *  Una vez realizado el script, procedemos a guardar el archivo presionando las teclas ctrl+o, le damos enter y finalmente ponemos ctrl+x para salir.
 
-## Verificación de la Ejecución del Script realizado en nuestro sistema
+## VERIFICACIÓN DEL SCRIPT
 * Es importante verificar que el script se haya ejecutado correctamente, ya que valida que todo el código funcione como se esperaba, permitiendo la detección y corrección de errores, entre otras funciones. 
 * Ejecutamos el siguiente comando:
 ``` sh
@@ -40,7 +40,7 @@ chmod +x script.sh
 
  ![Captura de pantalla 2025-01-09 220157](https://github.com/user-attachments/assets/1f1e15f8-b4d9-42b1-a6e0-9eba4d60cc91)
 
-## Ingreso de Información Necesaria
+## INGRESO DE INFORMACIÓN NECESARIA
 * En la terminal  de CentOS ponemos: 
 ``` sh
 ./script.sh 
@@ -49,7 +49,7 @@ chmod +x script.sh
 
 ![image](https://github.com/user-attachments/assets/ec23ddd7-536b-4122-8164-3ca50710def1)
 
-## Funcionalidades del Sistema
+## FUNCIONALIDADES DEL SISTEMA
 1. **Listar los usuarios existentes en el sistema**: Verificamos con la opción **1** la información de todos los usuarios que hay en el sistema de una manera más ordenada, siendo ideal para conocer quienes tienen acceso al sistema.
 ```sh
 Opción: 1
