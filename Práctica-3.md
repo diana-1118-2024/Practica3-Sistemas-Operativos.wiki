@@ -1,3 +1,7 @@
+### Elaborado por:
+* Diana Rocio Nieves Cabrera 
+* Paola Fernanda Tenesaca Otavalo
+
 # Resumen
 *  Desarrollamos un script en Bash que incluye un administrador colaborativo para gestionar usuarios y grupos en CentOS. Mediante este menú listamos los usuarios, grupos y terminales, e incluso información detallada de cada uno de ellos, visualizamos la existencia de usuarios y grupos para evitar errores. También utilizamos otras funciones prácticas para subir archivos de logs al servidor, empleamos AWK para filtrar la información y crear un archivo CSV, el cual lo revisamos en Excel.
 
